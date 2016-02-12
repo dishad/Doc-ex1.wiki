@@ -1,8 +1,8 @@
 =====  =====  =======
-A      B      A **or** B
+  A      B    A and B
 =====  =====  =======
 False  False  False
-True   False  True
-False  True   True
-True   True   **True**
+True   False  False
+False  True   False
+True   True   True
 =====  =====  =======
